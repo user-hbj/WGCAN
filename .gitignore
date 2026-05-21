@@ -1,0 +1,18 @@
+# 忽略所有数据集、预处理后的 npy 文件
+*.npy
+/mnt/data/
+processed_train/
+processed_test/
+
+# 忽略日志和可视化文件
+logs/
+logs_tensorboard/
+Test_Results/
+*.log
+
+# 忽略系统和 IDE 缓存
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
